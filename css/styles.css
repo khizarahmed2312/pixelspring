@@ -1309,6 +1309,7 @@ ol {
 
 .field input[type="text"],
 .field input[type="email"],
+.field input[type="tel"],
 .field textarea {
   width: 100%;
   background-color: var(--bg-creme);
@@ -1342,62 +1343,6 @@ ol {
   font-weight: 600;
   color: var(--brand-red);
   min-height: 1.1em;
-}
-
-.budget-fieldset {
-  border: 0;
-  padding: 0;
-  margin-inline: 0;
-}
-
-.budget-fieldset legend {
-  margin-bottom: 8px;
-}
-
-.budget-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.budget-pill {
-  position: relative;
-  display: inline-flex;
-  cursor: pointer;
-}
-
-.budget-pill input {
-  position: absolute;
-  opacity: 0;
-  width: 1px;
-  height: 1px;
-}
-
-.budget-pill span {
-  padding: 8px 14px;
-  border-radius: var(--radius-pill);
-  border: 1.5px solid var(--border-strong);
-  font-size: 0.86rem;
-  font-weight: 600;
-  color: var(--ink-primary);
-  transition: background-color 0.18s var(--ease-out), color 0.18s var(--ease-out), border-color 0.18s var(--ease-out), transform 0.18s var(--ease-out);
-}
-
-.budget-pill:hover input:not(:checked) + span {
-  border-color: var(--brand-maroon);
-  background-color: var(--bg-creme);
-  transform: translateY(-1px);
-}
-
-.budget-pill input:checked + span {
-  background-color: var(--brand-maroon);
-  border-color: var(--brand-maroon);
-  color: var(--bg-creme);
-}
-
-.budget-pill input:focus-visible + span {
-  outline: 2.5px solid var(--brand-red);
-  outline-offset: 2px;
 }
 
 .form-note {

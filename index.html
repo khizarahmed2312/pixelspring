@@ -720,7 +720,7 @@
           <div class="contact-brand-side">
             <h2 id="contact-title" class="contact-title">Ready to launch your next campaign?</h2>
             <p class="contact-copy">
-              Share your goals, timeline, and budget. We will reply with a practical initial game plan and honest next steps—no pushy sales pitch.
+              Share your goals and project details. We will reply with a practical initial game plan and honest next steps—no pushy sales pitch.
             </p>
             <dl class="contact-meta">
               <div>
@@ -753,32 +753,17 @@
                 </div>
               </div>
 
-              <div class="field">
-                <label for="company">Company or website</label>
-                <input id="company" name="company" type="text" autocomplete="organization" placeholder="https://company.com">
-              </div>
-
-              <fieldset class="field budget-fieldset">
-                <legend>Estimated monthly budget (PKR)</legend>
-                <div class="budget-options">
-                  <label class="budget-pill">
-                    <input type="radio" name="budget" value="PKR 50k–100k / mo" checked>
-                    <span>PKR 50k–100k</span>
-                  </label>
-                  <label class="budget-pill">
-                    <input type="radio" name="budget" value="PKR 100k–250k / mo">
-                    <span>PKR 100k–250k</span>
-                  </label>
-                  <label class="budget-pill">
-                    <input type="radio" name="budget" value="PKR 250k+ / mo">
-                    <span>PKR 250k+</span>
-                  </label>
-                  <label class="budget-pill">
-                    <input type="radio" name="budget" value="One-time project">
-                    <span>One-time project</span>
-                  </label>
+              <div class="form-row-two">
+                <div class="field">
+                  <label for="phone">Phone number</label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+92 300 1234567">
+                  <span class="field-error" id="error-phone" aria-live="polite"></span>
                 </div>
-              </fieldset>
+                <div class="field">
+                  <label for="company">Company name</label>
+                  <input id="company" name="company" type="text" autocomplete="organization" placeholder="Acme Studio">
+                </div>
+              </div>
 
               <div class="field">
                 <label for="message">What are you looking to achieve?</label>

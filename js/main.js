@@ -477,8 +477,10 @@
 
       const nameVal = form.name.value.trim();
       const emailVal = form.email.value.trim();
+      const phoneVal = form.phone.value.trim();
       const messageVal = form.message.value.trim();
       const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const phoneDigits = phoneVal.replace(/\D/g, "");
 
       const okName = setFieldError(
         "name",
@@ -490,6 +492,11 @@
         "error-email",
         emailPattern.test(emailVal) ? "" : "Please enter a valid work email address."
       );
+      const okPhone = setFieldError(
+        "phone",
+        "error-phone",
+        phoneDigits.length >= 7 ? "" : "Please enter a valid phone number."
+      );
       const okMsg = setFieldError(
         "message",
         "error-message",
@@ -498,16 +505,13 @@
           : "Share a brief note (at least 10 characters) about your goals."
       );
 
-      if (!okName || !okEmail || !okMsg) {
+      if (!okName || !okEmail || !okPhone || !okMsg) {
         const firstInvalid = form.querySelector(".is-invalid");
         if (firstInvalid) firstInvalid.focus();
         return;
       }
 
-      const selectedBudget =
-        form.querySelector('input[name="budget"]:checked')?.value || "Not specified";
-
-      formSuccessText.textContent = `Thanks, ${nameVal}. We logged your inquiry (${selectedBudget}) and will reply to ${emailVal} within one business day.`;
+      formSuccessText.textContent = `Thanks, ${nameVal}. We received your inquiry and will reach out to ${emailVal} or ${phoneVal} within one business day.`;
       form.hidden = true;
       formSuccess.hidden = false;
       if (resetFormBtn) resetFormBtn.focus();

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Meridian Pay B2B fintech analytics and web platform visual">
+  <defs>
+    <linearGradient id="mer-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECEAD8"/>
+      <stop offset="100%" stop-color="#DCD7BF"/>
+    </linearGradient>
+    <linearGradient id="mer-desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F6EA"/>
+      <stop offset="100%" stop-color="#E1DCC5"/>
+    </linearGradient>
+    <linearGradient id="mer-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CD2A27" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#CD2A27" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="mer-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8C3AF"/>
+      <stop offset="50%" stop-color="#E6E2CF"/>
+      <stop offset="100%" stop-color="#B9B39E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#mer-bg)"/>
+
+  <!-- Background architectural accent block -->
+  <rect x="520" y="0" width="280" height="390" fill="#741612" opacity="0.08"/>
+  <circle cx="670" cy="118" r="78" fill="#CD2A27" opacity="0.1"/>
+  <circle cx="120" cy="120" r="108" stroke="#741612" stroke-opacity="0.08" stroke-width="1.5" fill="none"/>
+
+  <!-- Desk surface -->
+  <rect x="0" y="382" width="800" height="118" fill="url(#mer-desk)"/>
+  <line x1="0" y1="382" x2="800" y2="382" stroke="#741612" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Contact shadow -->
+  <ellipse cx="400" cy="404" rx="290" ry="20" fill="#4A0D0B" opacity="0.16"/>
+
+  <!-- Minimalist notebook & crimson pen -->
+  <g transform="translate(52, 344) rotate(-6)">
+    <rect x="0" y="0" width="118" height="72" rx="4" fill="#741612"/>
+    <rect x="8" y="0" width="4" height="72" fill="#4A0D0B"/>
+    <rect x="24" y="18" width="52" height="3" rx="1.5" fill="#F5F5E6" opacity="0.8"/>
+    <rect x="24" y="28" width="32" height="2" rx="1" fill="#F5F5E6" opacity="0.4"/>
+  </g>
+  <g transform="translate(656, 396) rotate(12)">
+    <rect x="0" y="0" width="96" height="8" rx="4" fill="#1F1210"/>
+    <rect x="14" y="0" width="22" height="8" fill="#CD2A27"/>
+    <polygon points="96,0 108,4 96,8" fill="#C8A27A"/>
+  </g>
+
+  <!-- Sleek laptop presentation -->
+  <g transform="translate(132, 74)">
+    <!-- Screen lid -->
+    <rect x="18" y="0" width="500" height="314" rx="16" fill="#1F1210"/>
+    <!-- Camera dot -->
+    <circle cx="268" cy="11" r="2.5" fill="#4B3B38"/>
+    <!-- Screen display canvas -->
+    <rect x="30" y="22" width="476" height="278" rx="6" fill="#F5F5E6"/>
+
+    <!-- Minimal top nav bar in UI -->
+    <rect x="30" y="22" width="476" height="38" rx="6" fill="#EBEAD6"/>
+    <rect x="30" y="50" width="476" height="10" fill="#EBEAD6"/>
+    <line x1="30" y1="60" x2="506" y2="60" stroke="#741612" stroke-opacity="0.12" stroke-width="1"/>
+    <!-- Brand dot -->
+    <circle cx="54" cy="41" r="7" fill="#CD2A27"/>
+    <rect x="68" y="38" width="48" height="6" rx="3" fill="#741612"/>
+    <rect x="330" y="39" width="32" height="4" rx="2" fill="#5E4642" opacity="0.35"/>
+    <rect x="374" y="39" width="32" height="4" rx="2" fill="#5E4642" opacity="0.35"/>
+    <rect x="424" y="33" width="62" height="16" rx="8" fill="#CD2A27"/>
+
+    <!-- Sidebar -->
+    <rect x="30" y="60" width="84" height="240" fill="#F1F0DF"/>
+    <line x1="114" y1="60" x2="114" y2="300" stroke="#741612" stroke-opacity="0.08" stroke-width="1"/>
+    <rect x="44" y="80" width="56" height="18" rx="4" fill="#741612"/>
+    <rect x="44" y="108" width="48" height="6" rx="3" fill="#5E4642" opacity="0.3"/>
+    <rect x="44" y="126" width="54" height="6" rx="3" fill="#5E4642" opacity="0.25"/>
+    <rect x="44" y="144" width="42" height="6" rx="3" fill="#5E4642" opacity="0.25"/>
+    <rect x="44" y="162" width="50" height="6" rx="3" fill="#5E4642" opacity="0.25"/>
+
+    <!-- 3 KPI summary cards -->
+    <rect x="132" y="76" width="110" height="58" rx="6" fill="#FFFFFF" stroke="#741612" stroke-opacity="0.1"/>
+    <rect x="144" y="88" width="44" height="4" rx="2" fill="#5E4642" opacity="0.5"/>
+    <rect x="144" y="100" width="64" height="12" rx="3" fill="#1F1210"/>
+    <rect x="144" y="119" width="32" height="4" rx="2" fill="#CD2A27"/>
+
+    <rect x="254" y="76" width="110" height="58" rx="6" fill="#741612"/>
+    <rect x="266" y="88" width="44" height="4" rx="2" fill="#F5F5E6" opacity="0.6"/>
+    <rect x="266" y="100" width="68" height="12" rx="3" fill="#F5F5E6"/>
+    <rect x="266" y="119" width="38" height="4" rx="2" fill="#CD2A27"/>
+
+    <rect x="376" y="76" width="112" height="58" rx="6" fill="#FFFFFF" stroke="#741612" stroke-opacity="0.1"/>
+    <rect x="388" y="88" width="48" height="4" rx="2" fill="#5E4642" opacity="0.5"/>
+    <rect x="388" y="100" width="58" height="12" rx="3" fill="#1F1210"/>
+    <rect x="388" y="119" width="28" height="4" rx="2" fill="#CD2A27"/>
+
+    <!-- Primary pipeline chart card -->
+    <rect x="132" y="148" width="232" height="136" rx="6" fill="#FFFFFF" stroke="#741612" stroke-opacity="0.1"/>
+    <rect x="146" y="162" width="76" height="5" rx="2.5" fill="#1F1210"/>
+    <!-- Grid lines -->
+    <line x1="146" y1="192" x2="348" y2="192" stroke="#741612" stroke-opacity="0.08" stroke-dasharray="3 3"/>
+    <line x1="146" y1="222" x2="348" y2="222" stroke="#741612" stroke-opacity="0.08" stroke-dasharray="3 3"/>
+    <line x1="146" y1="252" x2="348" y2="252" stroke="#741612" stroke-opacity="0.1"/>
+    <!-- Smooth area + line curve -->
+    <path d="M146 252 L146 240 C174 234, 190 218, 214 216 C238 214, 254 226, 278 202 C302 178, 326 176, 348 166 L348 252 Z" fill="url(#mer-area)"/>
+    <path d="M146 240 C174 234, 190 218, 214 216 C238 214, 254 226, 278 202 C302 178, 326 176, 348 166" stroke="#CD2A27" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="348" cy="166" r="5" fill="#F5F5E6" stroke="#CD2A27" stroke-width="2.5"/>
+    <circle cx="278" cy="202" r="4" fill="#741612"/>
+
+    <!-- Segmented bar chart card -->
+    <rect x="376" y="148" width="112" height="136" rx="6" fill="#FFFFFF" stroke="#741612" stroke-opacity="0.1"/>
+    <rect x="390" y="162" width="52" height="5" rx="2.5" fill="#1F1210"/>
+    <rect x="392" y="232" width="12" height="36" rx="2" fill="#EBEAD6"/>
+    <rect x="410" y="216" width="12" height="52" rx="2" fill="#741612" opacity="0.35"/>
+    <rect x="428" y="224" width="12" height="44" rx="2" fill="#741612" opacity="0.65"/>
+    <rect x="446" y="196" width="12" height="72" rx="2" fill="#741612"/>
+    <rect x="464" y="180" width="12" height="88" rx="2" fill="#CD2A27"/>
+
+    <!-- Laptop base chassis -->
+    <path d="M-24 314 L560 314 L544 328 C538 332, 526 334, 512 334 L24 334 C10 334, -2 332, -8 328 Z" fill="url(#mer-metal)"/>
+    <rect x="218" y="314" width="100" height="7" rx="3.5" fill="#9E9884"/>
+  </g>
+</svg>

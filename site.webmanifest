@@ -1,0 +1,21 @@
+{
+  "name": "PixelSpring — Digital Marketing Agency",
+  "short_name": "PixelSpring",
+  "description": "Performance marketing, SEO, brand creative, and conversion-first web experiences built to turn attention into pipeline.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F5E6",
+  "theme_color": "#741612",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/logos/logo-icon-maroon-creme.png",
+      "sizes": "83x83",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Solstice Skin editorial botanical skincare campaign visual">
+  <defs>
+    <linearGradient id="sol-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F6EA"/>
+      <stop offset="55%" stop-color="#EBE8D4"/>
+      <stop offset="100%" stop-color="#DCD6BA"/>
+    </linearGradient>
+    <linearGradient id="sol-arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#741612"/>
+      <stop offset="100%" stop-color="#4A0D0B"/>
+    </linearGradient>
+    <linearGradient id="sol-bottle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A201D"/>
+      <stop offset="32%" stop-color="#CD2A27"/>
+      <stop offset="68%" stop-color="#A6201C"/>
+      <stop offset="100%" stop-color="#5E110E"/>
+    </linearGradient>
+    <linearGradient id="sol-jar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FBFBF2"/>
+      <stop offset="55%" stop-color="#F1EFE0"/>
+      <stop offset="100%" stop-color="#DCD7C0"/>
+    </linearGradient>
+    <linearGradient id="sol-plinth" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E7E3CE"/>
+      <stop offset="55%" stop-color="#F5F4E5"/>
+      <stop offset="100%" stop-color="#CFC9AE"/>
+    </linearGradient>
+    <radialGradient id="sol-glow" cx="62%" cy="34%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sol-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="800" height="500" fill="url(#sol-bg)"/>
+  <circle cx="510" cy="175" r="240" fill="url(#sol-glow)"/>
+
+  <!-- Editorial arched niche -->
+  <path d="M235 420 L235 205 C235 110 310 50 400 50 C490 50 565 110 565 205 L565 420 Z" fill="url(#sol-arch)"/>
+  <!-- Inner warm cream sun halo -->
+  <circle cx="400" cy="205" r="108" fill="#F5F5E6" opacity="0.1"/>
+  <circle cx="430" cy="185" r="68" fill="#CD2A27" opacity="0.28"/>
+
+  <!-- Subtle architectural grid lines -->
+  <line x1="60" y1="420" x2="740" y2="420" stroke="#741612" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="645" cy="112" r="46" stroke="#CD2A27" stroke-opacity="0.25" stroke-width="1.5" fill="none"/>
+  <circle cx="645" cy="112" r="2" fill="#CD2A27" opacity="0.6"/>
+
+  <!-- Soft shadow cast by botanical leaf on wall -->
+  <ellipse cx="320" cy="360" rx="115" ry="18" fill="#2A0807" opacity="0.32" filter="url(#sol-blur)"/>
+
+  <!-- Stone plinth -->
+  <rect x="200" y="378" width="400" height="122" fill="url(#sol-plinth)"/>
+  <rect x="200" y="378" width="400" height="8" fill="#FCFBF2"/>
+  <line x1="200" y1="386" x2="600" y2="386" stroke="#741612" stroke-opacity="0.1" stroke-width="1"/>
+  <!-- Plinth contact shadow -->
+  <ellipse cx="350" cy="382" rx="74" ry="8" fill="#4A0D0B" opacity="0.2"/>
+  <ellipse cx="472" cy="382" rx="68" ry="8" fill="#4A0D0B" opacity="0.16"/>
+
+  <!-- Dropper serum bottle -->
+  <g transform="translate(298, 134)">
+    <!-- Rubber bulb -->
+    <rect x="37" y="0" width="30" height="36" rx="14" fill="#1F1210"/>
+    <ellipse cx="46" cy="12" rx="4" ry="10" fill="#5E4642" opacity="0.45"/>
+    <!-- Collar -->
+    <rect x="30" y="32" width="44" height="18" rx="3" fill="#F5F5E6"/>
+    <rect x="30" y="45" width="44" height="5" fill="#DCD7C0"/>
+    <!-- Neck -->
+    <rect x="36" y="50" width="32" height="16" fill="#741612"/>
+    <!-- Shoulders & body -->
+    <path d="M12 104 C12 78, 28 66, 36 66 L68 66 C76 66, 92 78, 92 104 L92 238 C92 246, 86 250, 78 250 L26 250 C18 250, 12 246, 12 238 Z" fill="url(#sol-bottle)"/>
+    <!-- Glass highlight -->
+    <rect x="22" y="96" width="8" height="138" rx="4" fill="#FFFFFF" opacity="0.2"/>
+    <rect x="78" y="106" width="3" height="122" rx="1.5" fill="#F5F5E6" opacity="0.14"/>
+    <!-- Minimal creme label -->
+    <rect x="18" y="132" width="68" height="86" rx="2" fill="#F5F5E6"/>
+    <rect x="28" y="149" width="34" height="3" rx="1.5" fill="#741612"/>
+    <rect x="28" y="159" width="48" height="2" rx="1" fill="#5E4642" opacity="0.55"/>
+    <rect x="28" y="166" width="40" height="2" rx="1" fill="#5E4642" opacity="0.4"/>
+    <circle cx="52" cy="192" r="10" fill="#CD2A27"/>
+    <path d="M45 196 C48 188, 56 186, 59 190" stroke="#F5F5E6" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cream matte jar -->
+  <g transform="translate(414, 284)">
+    <!-- Jar base -->
+    <rect x="0" y="28" width="118" height="72" rx="8" fill="url(#sol-jar)"/>
+    <!-- Lid -->
+    <rect x="2" y="0" width="114" height="30" rx="5" fill="#741612"/>
+    <rect x="2" y="24" width="114" height="6" fill="#4A0D0B"/>
+    <rect x="14" y="6" width="22" height="3" rx="1.5" fill="#F5F5E6" opacity="0.22"/>
+    <!-- Label stripe -->
+    <rect x="0" y="48" width="118" height="24" fill="#EBEAD6"/>
+    <rect x="22" y="57" width="48" height="2.5" rx="1" fill="#741612"/>
+    <rect x="22" y="63" width="30" height="2" rx="1" fill="#CD2A27"/>
+  </g>
+
+  <!-- Foreground botanical leaves -->
+  <g transform="translate(105, 190)">
+    <path d="M0 310 C42 210, 68 122, 138 30" stroke="#741612" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M62 175 C10 155, -18 112, 8 78 C46 98, 66 132, 62 175 Z" fill="#741612"/>
+    <path d="M88 125 C128 118, 165 92, 178 58 C134 62, 102 86, 88 125 Z" fill="#9E1E1B"/>
+    <path d="M40 232 C85 228, 122 204, 134 166 C90 172, 58 196, 40 232 Z" fill="#CD2A27" opacity="0.9"/>
+    <path d="M98 78 C78 38, 86 4, 118 -6 C128 24, 120 56, 98 78 Z" fill="#741612"/>
+  </g>
+
+  <!-- Subtle editorial accent dot & arc -->
+  <path d="M652 380 A110 110 0 0 0 762 270" stroke="#741612" stroke-opacity="0.16" stroke-width="1.5" fill="none"/>
+  <rect x="52" y="48" width="26" height="4" rx="2" fill="#CD2A27"/>
+  <rect x="52" y="60" width="12" height="4" rx="2" fill="#741612"/>
+</svg>
